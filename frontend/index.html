@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaskFlow</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>TaskFlow</h1>
+      <p class="subtitle">A priority task scheduler &middot; Python API + vanilla JS</p>
+      <p id="health" class="health">checking service&hellip;</p>
+    </header>
+
+    <section class="card">
+      <h2>Add a task</h2>
+      <form id="task-form">
+        <input id="title" type="text" placeholder="What needs doing?" required />
+        <select id="priority">
+          <option value="high">High</option>
+          <option value="medium" selected>Medium</option>
+          <option value="low">Low</option>
+        </select>
+        <button type="submit">Add</button>
+      </form>
+      <p id="error" class="error" hidden></p>
+    </section>
+
+    <section class="card">
+      <h2>Up next</h2>
+      <p id="next" class="next">&mdash;</p>
+    </section>
+
+    <section class="card">
+      <h2>All tasks</h2>
+      <ul id="tasks" class="tasks"></ul>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
